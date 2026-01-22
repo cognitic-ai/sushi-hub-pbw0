@@ -35,8 +35,8 @@ export default function Layout() {
           <WebTabs.Screen
             name="(index)"
             options={{
-              title: "Home",
-              tabBarIcon: (props) => <MaterialIcons {...props} name="home" />,
+              title: "Menu",
+              tabBarIcon: (props) => <MaterialIcons {...props} name="restaurant-menu" />,
             }}
           />
           <WebTabs.Screen
@@ -50,12 +50,12 @@ export default function Layout() {
       ) : (
         <NativeTabs>
           <NativeTabs.Trigger name="(index)">
-            <Label>Home</Label>
+            <Label>Menu</Label>
             <Icon
               {...Platform.select({
-                ios: { sf: { default: "house", selected: "house.fill" } },
+                ios: { sf: { default: "list.bullet", selected: "list.bullet" } },
                 default: {
-                  src: <VectorIcon family={MaterialIcons} name="home" />,
+                  src: <VectorIcon family={MaterialIcons} name="restaurant-menu" />,
                 },
               })}
             />
